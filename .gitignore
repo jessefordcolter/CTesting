@@ -1,0 +1,10 @@
+# Ignore compiled object files
+*.o
+
+# Ignore the executable
+main
+
+# Ignore temporary files
+.DS_Store
+*.tmp
+*~

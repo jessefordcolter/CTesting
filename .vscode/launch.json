@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug C Program",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/main",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb"
+    }
+  ]
+}
+
+/*
+ * launch.json
+ * 
+ * Purpose:
+ * Configures VS Code to debug the compiled C executable.
+ * 
+ * How to Use:
+ * 1. Press F5 to start debugging.
+ * 2. Set breakpoints in any .c file to step through code.
+ * 3. Inspect variables, watch memory, and follow program flow.
+ * 
+ * Notes:
+ * - 'program' points to the executable produced by the Makefile.
+ * - 'cwd' sets the working directory for the program.
+ * - 'MIMode' is set to 'lldb' for Mac/Linux; use 'gdb' for Windows.
+ * - This configuration works repeatedly for all builds once the folder is set up.
+ */

@@ -1,0 +1,35 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build and Run C Program",
+        "type": "shell",
+        "command": "make && ./main",
+        "group": { "kind": "build", "isDefault": true },
+        "problemMatcher": ["$gcc"],
+        "presentation": {
+          "echo": true,
+          "reveal": "always",
+          "focus": true,
+          "panel": "shared"
+        }
+      }
+    ]
+  }
+  
+  
+  /*
+   * tasks.json
+   * 
+   * Purpose:
+   * Defines automated tasks in VS Code for building and running your C programs.
+   * 
+   * Tasks:
+   * - "Build C Program": Runs 'make' to compile your source code.
+   * - "Run Program": Executes the compiled 'main' executable.
+   *
+   * Notes:
+   * - After setup, you can trigger build with Ctrl+Shift+B.
+   * - You can add more tasks if needed (e.g., automated tests or scripts).
+   */
+  
